@@ -6,6 +6,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Added
+
+- Added support for Bedrock Dedicated Server 1.26.7x, which Endstone 0.11.17 and 0.11.18 run (#7).
+
+### Removed
+
+- **BREAKING**: Removed support for Bedrock Dedicated Server 1.26.6x; use 0.3.0 with Endstone 0.11.15 for those.
+
 ## [0.3.0] - 2026-11-16
 
 ### Added
