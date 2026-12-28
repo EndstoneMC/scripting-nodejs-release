@@ -24,9 +24,8 @@ itself is closed source.
 
 Tested on 1.26.70. Linux means glibc 2.35 or newer: Ubuntu 22.04+ or Debian 12+.
 
-**0.3.0 crashes the server on Bedrock 1.26.70, which Endstone 0.11.17 runs**
-([#7](https://github.com/EndstoneMC/scripting-nodejs-release/issues/7)). Use 0.4.0 there, or stay on
-Endstone 0.11.15.
+Update to 0.4.0 together with Endstone 0.11.17: 0.3.0 crashes on Bedrock 1.26.70
+([#7](https://github.com/EndstoneMC/scripting-nodejs-release/issues/7)).
 
 Other Bedrock versions are tried on a best-effort basis. If the plugin cannot attach, it logs
 `scripting-nodejs could not hook into this Bedrock server, so scripts will run on Bedrock's built-in engine.`
