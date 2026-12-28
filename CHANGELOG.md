@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-28
+
 ### Added
 
 - Added support for Bedrock Dedicated Server 1.26.7x, which Endstone 0.11.17 and 0.11.18 run (#7).
@@ -102,7 +104,8 @@ The first release, and a pre-release.
 - The server's script timings, memory figures and `Slow`, `Spike`, `Hang` and high-memory watchdog events come from the real engine.
 - Stack traces from a pack built with a bundler that records debug ids can be mapped back to the original sources.
 
-[Unreleased]: https://github.com/EndstoneMC/scripting-nodejs-release/compare/v0.3.0...HEAD
+[Unreleased]: https://github.com/EndstoneMC/scripting-nodejs-release/compare/v0.4.0...HEAD
+[0.4.0]: https://github.com/EndstoneMC/scripting-nodejs-release/compare/v0.3.0...v0.4.0
 [0.3.0]: https://github.com/EndstoneMC/scripting-nodejs-release/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/EndstoneMC/scripting-nodejs-release/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/EndstoneMC/scripting-nodejs-release/releases/tag/v0.1.0
